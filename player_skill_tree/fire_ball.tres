@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="SkillNode" format=3 uid="uid://dbt2ie5xgmlri"]
+
+[ext_resource type="Script" uid="uid://bclxwxfj85ann" path="res://skill_node.gd" id="1_kfxu4"]
+[ext_resource type="Script" uid="uid://8b6ohuuo1u15" path="res://skill_port.gd" id="2_yckl2"]
+
+[resource]
+script = ExtResource("1_kfxu4")
+skill_name = "Fire Ball"
+metadata/_custom_type_script = "uid://bclxwxfj85ann"

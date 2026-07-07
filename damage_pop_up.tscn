@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://digstots8aagk"]
+
+[ext_resource type="Script" uid="uid://cwxsw7eso06sm" path="res://damage_pop_up.gd" id="1_o61la"]
+
+[node name="DamagePopUp" type="Label" unique_id=588520005]
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_o61la")

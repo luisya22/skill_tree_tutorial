@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="SkillNode" format=3 uid="uid://yjbuvl5e72ob"]
+
+[ext_resource type="Script" uid="uid://bclxwxfj85ann" path="res://skill_node.gd" id="1_rtmng"]
+[ext_resource type="Script" uid="uid://8b6ohuuo1u15" path="res://skill_port.gd" id="2_63cm7"]
+[ext_resource type="Resource" uid="uid://b8870l66fpjmc" path="res://player_skill_tree/water_port.tres" id="3_63cm7"]
+
+[resource]
+script = ExtResource("1_rtmng")
+skill_name = "Water Punch"
+transitions = Array[ExtResource("2_63cm7")]([ExtResource("3_63cm7")])
+metadata/_custom_type_script = "uid://bclxwxfj85ann"

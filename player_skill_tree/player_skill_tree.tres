@@ -1,0 +1,13 @@
+[gd_resource type="Resource" script_class="SkillTree" format=3 uid="uid://b3rcpvjeylqf2"]
+
+[ext_resource type="Script" uid="uid://btmv1hv538dnx" path="res://skill_tree.gd" id="1_i3g7f"]
+[ext_resource type="Script" uid="uid://bclxwxfj85ann" path="res://skill_node.gd" id="2_lp8ml"]
+[ext_resource type="Resource" uid="uid://dbt2ie5xgmlri" path="res://player_skill_tree/fire_ball.tres" id="3_lp8ml"]
+[ext_resource type="Resource" uid="uid://yjbuvl5e72ob" path="res://player_skill_tree/water_punch.tres" id="4_xg4p7"]
+[ext_resource type="Resource" uid="uid://vxaqcw2sqcw2" path="res://player_skill_tree/water_kick.tres" id="5_w2u64"]
+[ext_resource type="Resource" uid="uid://oaa0j5x30rc4" path="res://player_skill_tree/fire_stack.tres" id="6_w2u64"]
+
+[resource]
+script = ExtResource("1_i3g7f")
+skills = Array[ExtResource("2_lp8ml")]([ExtResource("3_lp8ml"), ExtResource("4_xg4p7"), ExtResource("5_w2u64"), ExtResource("6_w2u64")])
+metadata/_custom_type_script = "uid://btmv1hv538dnx"

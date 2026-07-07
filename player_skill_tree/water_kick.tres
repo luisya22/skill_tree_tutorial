@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="SkillNode" format=3 uid="uid://vxaqcw2sqcw2"]
+
+[ext_resource type="Script" uid="uid://bclxwxfj85ann" path="res://skill_node.gd" id="1_bpsdo"]
+[ext_resource type="Script" uid="uid://8b6ohuuo1u15" path="res://skill_port.gd" id="2_3sdwk"]
+
+[resource]
+script = ExtResource("1_bpsdo")
+skill_name = "Water Kick"
+metadata/_custom_type_script = "uid://bclxwxfj85ann"

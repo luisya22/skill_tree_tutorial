@@ -1,0 +1,11 @@
+[gd_resource type="Resource" script_class="SkillNode" format=3 uid="uid://oaa0j5x30rc4"]
+
+[ext_resource type="Script" uid="uid://bclxwxfj85ann" path="res://skill_node.gd" id="1_fvscu"]
+[ext_resource type="Script" uid="uid://8b6ohuuo1u15" path="res://skill_port.gd" id="2_agrqk"]
+[ext_resource type="Resource" uid="uid://dl1gsu48eqn0v" path="res://player_skill_tree/fire_port.tres" id="3_agrqk"]
+
+[resource]
+script = ExtResource("1_fvscu")
+skill_name = "Fire Stack"
+transitions = Array[ExtResource("2_agrqk")]([ExtResource("3_agrqk")])
+metadata/_custom_type_script = "uid://bclxwxfj85ann"

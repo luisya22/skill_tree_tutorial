@@ -1,0 +1,6 @@
+[gd_scene format=3 uid="uid://cg6y17qbx7wgv"]
+
+[ext_resource type="Script" uid="uid://0jmpq747r1bf" path="res://skill_tree_controller.gd" id="1_a0jle"]
+
+[node name="SkillTreeController" type="Node2D" unique_id=1864975978]
+script = ExtResource("1_a0jle")

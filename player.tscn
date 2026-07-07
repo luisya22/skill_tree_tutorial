@@ -1,0 +1,11 @@
+[gd_scene format=3 uid="uid://hb712vpopc3b"]
+
+[ext_resource type="Script" uid="uid://dwxje0agxa54r" path="res://player.gd" id="1_4flbx"]
+[ext_resource type="PackedScene" uid="uid://cg6y17qbx7wgv" path="res://skill_tree_controller.tscn" id="2_onrkg"]
+[ext_resource type="Resource" uid="uid://b3rcpvjeylqf2" path="res://player_skill_tree/player_skill_tree.tres" id="3_i3pqv"]
+
+[node name="Player" type="Node2D" unique_id=1176546121]
+script = ExtResource("1_4flbx")
+
+[node name="SkillTreeController" parent="." unique_id=1864975978 instance=ExtResource("2_onrkg")]
+skill_tree = ExtResource("3_i3pqv")

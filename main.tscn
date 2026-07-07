@@ -1,0 +1,17 @@
+[gd_scene format=3 uid="uid://canaf2bk2k7s"]
+
+[ext_resource type="PackedScene" uid="uid://hb712vpopc3b" path="res://player.tscn" id="1_ig7tw"]
+[ext_resource type="PackedScene" uid="uid://b6sblrf4l7xms" path="res://ui.tscn" id="2_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://d3671s3diksv" path="res://game_controller.tscn" id="3_h2yge"]
+
+[node name="Main" type="Node2D" unique_id=1185897166]
+
+[node name="Player" parent="." unique_id=911795511 instance=ExtResource("1_ig7tw")]
+
+[node name="GameController" parent="." unique_id=2125608841 node_paths=PackedStringArray("player") instance=ExtResource("3_h2yge")]
+player = NodePath("../Player")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="." unique_id=1934858823]
+
+[node name="UI" parent="CanvasLayer" unique_id=114294603 node_paths=PackedStringArray("game_controller") instance=ExtResource("2_0xm2m")]
+game_controller = NodePath("../../GameController")

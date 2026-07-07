@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="SkillPort" format=3 uid="uid://dl1gsu48eqn0v"]
+
+[ext_resource type="Script" uid="uid://8b6ohuuo1u15" path="res://skill_port.gd" id="1_7n762"]
+
+[resource]
+script = ExtResource("1_7n762")
+label = "fire_upgrade"
+target_skill = "Fire Ball"
+metadata/_custom_type_script = "uid://8b6ohuuo1u15"
